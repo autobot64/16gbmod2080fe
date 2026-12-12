@@ -1,0 +1,380 @@
+{
+ "fe_TU104_rom": {
+  "note": "decoded timings (controller cycles, tentative decode); strap 5 and 7 have no timing entry",
+  "bands": [
+   {
+    "min_mhz": 0,
+    "max_mhz": 540,
+    "strap0": {
+     "CL": 9,
+     "tRAS": 4,
+     "tRC": 6,
+     "tRFC": 13,
+     "tRP": 2,
+     "tWR": 4
+    },
+    "strap6": {
+     "CL": 9,
+     "tRAS": 4,
+     "tRC": 6,
+     "tRFC": 13,
+     "tRP": 2,
+     "tWR": 4
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 541,
+    "max_mhz": 1249,
+    "strap0": {
+     "CL": 9,
+     "tRAS": 7,
+     "tRC": 11,
+     "tRFC": 25,
+     "tRP": 4,
+     "tWR": 4
+    },
+    "strap6": {
+     "CL": 9,
+     "tRAS": 7,
+     "tRC": 11,
+     "tRFC": 25,
+     "tRP": 4,
+     "tWR": 4
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 2005,
+    "max_mhz": 4699,
+    "strap0": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap6": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 4700,
+    "max_mhz": 5500,
+    "strap0": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap6": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 5501,
+    "max_mhz": 6300,
+    "strap0": {
+     "CL": 22,
+     "tRAS": 45,
+     "tRC": 68,
+     "tRFC": 180,
+     "tRP": 23,
+     "tWR": 23
+    },
+    "strap6": {
+     "CL": 22,
+     "tRAS": 45,
+     "tRC": 68,
+     "tRFC": 180,
+     "tRP": 23,
+     "tWR": 23
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 6301,
+    "max_mhz": 6700,
+    "strap0": {
+     "CL": 23,
+     "tRAS": 49,
+     "tRC": 74,
+     "tRFC": 195,
+     "tRP": 25,
+     "tWR": 25
+    },
+    "strap6": {
+     "CL": 23,
+     "tRAS": 49,
+     "tRC": 74,
+     "tRFC": 195,
+     "tRP": 25,
+     "tWR": 25
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 6701,
+    "max_mhz": 9000,
+    "strap0": {
+     "CL": 24,
+     "tRAS": 52,
+     "tRC": 78,
+     "tRFC": 210,
+     "tRP": 26,
+     "tWR": 27
+    },
+    "strap6": {
+     "CL": 24,
+     "tRAS": 52,
+     "tRC": 78,
+     "tRFC": 210,
+     "tRP": 26,
+     "tWR": 27
+    },
+    "strap7": null
+   }
+  ],
+  "configs": [
+   {
+    "strap": 0,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 1,
+    "vendor": "Micron",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 2,
+    "vendor": "SK hynix",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 3,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 5,
+    "vendor": "SK hynix",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 6,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 7,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   }
+  ]
+ },
+ "evga_2080_181022_rom": {
+  "note": "decoded timings (controller cycles, tentative decode); strap 5 and 7 have no timing entry",
+  "bands": [
+   {
+    "min_mhz": 0,
+    "max_mhz": 540,
+    "strap0": {
+     "CL": 9,
+     "tRAS": 4,
+     "tRC": 6,
+     "tRFC": 13,
+     "tRP": 2,
+     "tWR": 4
+    },
+    "strap6": {
+     "CL": 9,
+     "tRAS": 4,
+     "tRC": 6,
+     "tRFC": 13,
+     "tRP": 2,
+     "tWR": 4
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 541,
+    "max_mhz": 1249,
+    "strap0": {
+     "CL": 9,
+     "tRAS": 7,
+     "tRC": 11,
+     "tRFC": 25,
+     "tRP": 4,
+     "tWR": 4
+    },
+    "strap6": {
+     "CL": 9,
+     "tRAS": 7,
+     "tRC": 11,
+     "tRFC": 25,
+     "tRP": 4,
+     "tWR": 4
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 2005,
+    "max_mhz": 4699,
+    "strap0": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap6": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 4700,
+    "max_mhz": 5500,
+    "strap0": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap6": {
+     "CL": 20,
+     "tRAS": 38,
+     "tRC": 57,
+     "tRFC": 150,
+     "tRP": 19,
+     "tWR": 19
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 5501,
+    "max_mhz": 6300,
+    "strap0": {
+     "CL": 22,
+     "tRAS": 45,
+     "tRC": 68,
+     "tRFC": 180,
+     "tRP": 23,
+     "tWR": 23
+    },
+    "strap6": {
+     "CL": 22,
+     "tRAS": 45,
+     "tRC": 68,
+     "tRFC": 180,
+     "tRP": 23,
+     "tWR": 23
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 6301,
+    "max_mhz": 6700,
+    "strap0": {
+     "CL": 23,
+     "tRAS": 49,
+     "tRC": 74,
+     "tRFC": 195,
+     "tRP": 25,
+     "tWR": 25
+    },
+    "strap6": {
+     "CL": 23,
+     "tRAS": 49,
+     "tRC": 74,
+     "tRFC": 195,
+     "tRP": 25,
+     "tWR": 25
+    },
+    "strap7": null
+   },
+   {
+    "min_mhz": 6701,
+    "max_mhz": 9000,
+    "strap0": {
+     "CL": 24,
+     "tRAS": 52,
+     "tRC": 78,
+     "tRFC": 210,
+     "tRP": 26,
+     "tWR": 27
+    },
+    "strap6": {
+     "CL": 24,
+     "tRAS": 52,
+     "tRC": 78,
+     "tRFC": 210,
+     "tRP": 26,
+     "tWR": 27
+    },
+    "strap7": null
+   }
+  ],
+  "configs": [
+   {
+    "strap": 0,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 1,
+    "vendor": "Micron",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 2,
+    "vendor": "SK hynix",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 3,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 5,
+    "vendor": "SK hynix",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 6,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   },
+   {
+    "strap": 7,
+    "vendor": "Samsung",
+    "type": "GDDR6"
+   }
+  ]
+ }
+}
